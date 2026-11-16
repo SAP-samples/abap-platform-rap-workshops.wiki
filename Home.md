@@ -9,7 +9,8 @@ This page contains a collections of materials for hands-on sessions at customer,
 ABAP Cloud is the development model for building lifecycle-stable and cloud-ready apps, services, and extensions that follow clean core principles by default. ABAP Cloud is available on SAP BTP ABAP environment, SAP S/4HANA Cloud Public Edition (3-system landscape required) , and as of Release 2022 of SAP S/4HANA Cloud Private Edition and SAP S/4HANA. RAP is at the heart of ABAP Cloud for transactional scenarios. 
 
 Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud) | [ABAP RESTful Application Programming Model (RAP)](https://pages.community.sap.com/topics/abap/rap)
-<br/>
+
+<!-- <br/> -->
 
 ## Available Hands-On Workshops
 
@@ -57,7 +58,7 @@ Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud
 
 [RAP640 - Use ABAP Cloud to build extensions for SAP S/4HANA Cloud Private Edition and SAP S/4HANA - Mitigating missing released SAP APIs in the 3-tier extensibility model](https://github.com/SAP-samples/abap-platform-rap640)
 
-<br/>
+<!-- <br/> -->
 
 ## Requirements
 
