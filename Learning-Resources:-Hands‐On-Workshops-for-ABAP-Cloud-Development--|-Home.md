@@ -24,7 +24,7 @@ Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud
 
 [RAP110 - \[Intermediate\] Build SAP Fiori Apps with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap110)
 
-[RAP400 - Writing ABAP Unit Tests for Apps built with the ABAP RESTful Application Programming Model (RAP)](/rap4xx/rap400#readme)
+[RAP400 - Writing ABAP Unit Tests for Apps built with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap-workshops/tree/main/rap4xx/rap400#readme)
 
 [AD164 - Get started with ABAP Cloud for classic ABAP developers](https://github.com/SAP-samples/teched2025-AD164)
 
@@ -34,17 +34,17 @@ Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud
 
 ### Embedded Analytics with ABAP Cloud
 
-[RAP500 - \[Beginner\] Developing for Analytics with the SAP BTP ABAP Environment (long version, requires licensed system)](/rap5xx/rap500#readme)
+[RAP500 - \[Beginner\] Developing for Analytics with the SAP BTP ABAP Environment (long version, requires licensed system)](https://github.com/SAP-samples/abap-platform-rap-workshops/tree/main/rap5xx/rap500#readme)
 
-[RAP510 - \[Beginner\] Developing for Analytics with the SAP BTP ABAP Environment (short version, requires licensed system)](/rap5xx/rap510#readme)
+[RAP510 - \[Beginner\] Developing for Analytics with the SAP BTP ABAP Environment (short version, requires licensed system)](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/rap5xx/rap510/readme.md)
 
 [DT187v - \[Beginner\] Build Analytical Applications with ABAP Cloud)](https://github.com/SAP-samples/teched2023-DT187v)
 
 ### Developer and Side-by-Side Extensibility with ABAP Cloud
 
-[RAP610 - \[Beginner\] Use ABAP Cloud for SAP S/4HANA (Cloud) extensions](/rap6xx/rap610#readme)
+[RAP610 - \[Beginner\] Use ABAP Cloud for SAP S/4HANA (Cloud) extensions](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/rap6xx/rap610/README.md)
 
-[RAP620 - Side-by-side extensibility with SAP BTP ABAP environment](/rap6xx/rap620#readme)
+[RAP620 - Side-by-side extensibility with SAP BTP ABAP environment](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/rap6xx/rap620/readme.md)
 
 [RAP630 - Cloud ERP Extensibility, with focus on RAP extensibility options](https://github.com/SAP-samples/abap-platform-rap630)
 
@@ -56,14 +56,14 @@ Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud
 
 Please refer to the _**Requirements**_ section in each workshop for workshop-specific information.
 
-For general information, see [requirements document](requirements_rap_workshops.md).
+For general information, see [requirements document](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/requirements_rap_workshops.md).
 
 
 ## Download and Installation
 
 You need to download and install the lates ABAP development tools for Eclipse (ADT) as described in the [Prerequisites](#requirements) section.
 
-You can download the source code for the solution packages of the hand-on workshops  - if available - using ZABAPGIT or the abapGIT PlugIn as described here  [readme_source_code](/readme_source_code.md). 
+You can download the source code for the solution packages of the hand-on workshops  - if available - using ZABAPGIT or the abapGIT PlugIn as described here  [readme_source_code](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/readme_source_code.md). 
 
 You can find workshop-specific information in the respective Git repository. Refer to the respective _**Solution Package**_ section.
 
