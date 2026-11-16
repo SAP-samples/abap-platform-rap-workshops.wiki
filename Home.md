@@ -22,7 +22,7 @@ Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud
 
 ### ABAP Cloud development with Agentic AI
 
-[RAP130 - \[Beginner\] Build apps and web APIs with ABAP Cloud using agentic AI](https://github.com/SAP-samples/abap-platform-rap130) 
+[RAP130 - \[Beginner\] Build apps and web APIs with ABAP Cloud using agentic AI in VS Code ](https://github.com/SAP-samples/abap-platform-rap130) 
 
 ### ABAP Cloud development
 
