@@ -32,6 +32,8 @@ Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud
 
 [RAP200 – \[Intermediate\] Explore ABAP Cloud Features in a Guided Scenario (Focus: RAP)](https://github.com/SAP-samples/abap-platform-rap200)
 
+[SAP CodeJam – \[Intermediate\] ABAP Cloud & ABAP RESTful Application Programming Model (RAP): SPECIAL EDITION](https://github.com/SAP-samples/abap-platform-codejam-latest-features-2608)
+
 [RAP400 – \[Beginner\] Writing ABAP Unit Tests for Apps built with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap-workshops/tree/main/rap4xx/rap400#readme)
 
 [AD164 – Get started with ABAP Cloud for classic ABAP developers](https://github.com/SAP-samples/teched2025-AD164)
