@@ -5,7 +5,7 @@ Welcome to the abap-platform-rap-workshops wiki!
 
 ## Description
 
-This page contains a colleations of materials for hands-on sessions at customer, partner, and community events focused on  ABAP Cloud, including the ABAP RESTful Application Programming Model (RAP). 
+This page contains a collections of materials for hands-on sessions at customer, partner, and community events focused on  ABAP Cloud, including the ABAP RESTful Application Programming Model (RAP). 
 
 ABAP Cloud is the development model for building lifecycle-stable and cloud-ready apps, services, and extensions that follow clean core principles by default. ABAP Cloud is available on SAP BTP ABAP environment, SAP S/4HANA Cloud Public Edition (3-system landscape required) , and as of Release 2022 of SAP S/4HANA Cloud Private Edition and SAP S/4HANA. RAP is at the heart of ABAP Cloud for transactional scenarios. 
 
@@ -18,23 +18,31 @@ Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud
 
 [RAP120 - \[Beginner\] Build SAP Fiori Apps with ABAP Cloud and SAP Joule for Developers](https://github.com/SAP-samples/abap-platform-rap120) 
 
+[RAP201 - \[Intermediate\] Build SAP Fiori Apps with ABAP Cloud and SAP Joule for Developers](https://github.tools.sap/ABAP-Product-Management/teched2026-AD260) 
+
+### ABAP Cloud development with Agentic AI
+
+[RAP130 - \[Beginner\] Build apps and web APIs with ABAP Cloud using agentic AI](https://github.com/SAP-samples/abap-platform-rap130) 
+
 ### ABAP Cloud development
 
-[RAP100 - \[Beginner\] Build SAP Fiori Apps with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap100)  
+[RAP100 – \[Beginner\] Build SAP Fiori Apps with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap100)  
 
-[RAP110 - \[Intermediate\] Build SAP Fiori Apps with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap110)
+[RAP110 – \[Intermediate\] Build SAP Fiori Apps with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap110)
 
-[RAP400 - Writing ABAP Unit Tests for Apps built with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap-workshops/tree/main/rap4xx/rap400#readme)
+[RAP200 – \[Intermediate\] Explore ABAP Cloud Features in a Guided Scenario (Focus: RAP)](https://github.com/SAP-samples/abap-platform-rap200)
 
-[AD164 - Get started with ABAP Cloud for classic ABAP developers](https://github.com/SAP-samples/teched2025-AD164)
+[RAP400 – \[Beginner\] Writing ABAP Unit Tests for Apps built with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap-workshops/tree/main/rap4xx/rap400#readme)
 
-[DT266 - Troubleshoot and Optimize ABAP Cloud Extensions in Cloud ERP](https://github.com/SAP-samples/teched2025-DT266)
+[AD164 – Get started with ABAP Cloud for classic ABAP developers](https://github.com/SAP-samples/teched2025-AD164)
+
+[DT266 – Troubleshoot and Optimize ABAP Cloud Extensions in Cloud ERP](https://github.com/SAP-samples/teched2025-DT266)
 
 [SAP Build and ABAP Cloud Basic Trial Offering](https://community.sap.com/t5/technology-blog-posts-by-sap/sap-build-and-abap-cloud-basic-trial-offering/ba-p/14117116)
 
 ### Embedded Analytics with ABAP Cloud
 
-[RAP500 - \[Beginner\] Developing for Analytics with the SAP BTP ABAP Environment (long version, requires licensed system)](https://github.com/SAP-samples/abap-platform-rap-workshops/tree/main/rap5xx/rap500#readme)
+[RAP500 – \[Beginner\] Developing for Analytics with the SAP BTP ABAP Environment (long version, requires licensed system)](https://github.com/SAP-samples/abap-platform-rap-workshops/tree/main/rap5xx/rap500#readme)
 
 [RAP510 - \[Beginner\] Developing for Analytics with the SAP BTP ABAP Environment (short version, requires licensed system)](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/rap5xx/rap510/readme.md)
 
