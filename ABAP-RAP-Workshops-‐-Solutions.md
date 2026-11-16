@@ -1,4 +1,4 @@
-# ABAP RAP Workshops - solutions
+# ABAP RAP Workshops - Solutions
 
 ## Description
 
