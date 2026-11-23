@@ -1,6 +1,6 @@
 Welcome to the abap-platform-rap-workshops wiki!
 
-# Learning Resources: Hands‐On Workshops for ABAP Cloud Development
+# Learning Resources: Hands‐On Workshops for ABAP Cloud Development 
 
 ## Description
 
