@@ -36,9 +36,9 @@ Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud
 
 [RAP400 – \[Beginner\] Writing ABAP Unit Tests for Apps built with the ABAP RESTful Application Programming Model (RAP)](https://github.com/SAP-samples/abap-platform-rap-workshops/tree/main/rap4xx/rap400#readme)
 
-[AD164 – Get started with ABAP Cloud for classic ABAP developers](https://github.com/SAP-samples/teched2025-AD164)
+[AD164 – \[Beginner\] Get started with ABAP Cloud for classic ABAP developers](https://github.com/SAP-samples/teched2025-AD164)
 
-[DT266 – Troubleshoot and Optimize ABAP Cloud Extensions in Cloud ERP](https://github.com/SAP-samples/teched2025-DT266)
+[DT266 – \[Beginner\] Troubleshoot and Optimize ABAP Cloud Extensions in Cloud ERP](https://github.com/SAP-samples/teched2025-DT266)
 
 [SAP Build and ABAP Cloud Basic Trial Offering](https://community.sap.com/t5/technology-blog-posts-by-sap/sap-build-and-abap-cloud-basic-trial-offering/ba-p/14117116)
 
