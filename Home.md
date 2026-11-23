@@ -60,11 +60,10 @@ Learn more:  [ABAP Cloud Development Model](https://help.sap.com/docs/abap-cloud
 
 [RAP640 - Use ABAP Cloud to build extensions for SAP S/4HANA Cloud Private Edition and SAP S/4HANA - Mitigating missing released SAP APIs in the 3-tier extensibility model](https://github.com/SAP-samples/abap-platform-rap640)
 
-<!-- <br/> -->
 
 ## Requirements
 
-Please refer to the _**Requirements**_ section in each workshop for workshop-specific information.
+Please refer to the _**Requirements**_ section of each workshop for specific prerequisites.
 
 For general information, see [requirements document](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/requirements_rap_workshops.md).
 
